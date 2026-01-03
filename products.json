@@ -1,0 +1,12 @@
+[
+  { "Name": "Молоко", "Price": 25.5, "Category": "Напої" },
+  { "Name": "Хліб", "Price": 15.0, "Category": "Випічка" },
+  { "Name": "Яблука", "Price": 40.0, "Category": "Фрукти" },
+  { "Name": "Сир", "Price": 80.5, "Category": "Молочні" },
+  { "Name": "Кава", "Price": 120.0, "Category": "Напої" },
+  { "Name": "Цукерки", "Price": 50.0, "Category": "Солодощі" },
+  { "Name": "Чай", "Price": 60.0, "Category": "Напої" },
+  { "Name": "Йогурт", "Price": 35.0, "Category": "Молочні" },
+  { "Name": "Банани", "Price": 45.0, "Category": "Фрукти" },
+  { "Name": "Печиво", "Price": 30.0, "Category": "Солодощі" }
+]
